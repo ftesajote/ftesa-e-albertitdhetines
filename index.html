@@ -774,9 +774,9 @@
       <div class="floral-divider">✦ ✦ ✦</div>
       <p class="names-tagline" id="ceremonyTag">Ceremonia e Martesës</p>
       <div class="couple-names">
-        <span class="name-groom" id="groomName">Artan</span>
+        <span class="name-groom" id="groomName">Donat</span>
         <span class="name-amp">&amp;</span>
-        <span class="name-bride" id="brideName">Arta</span>
+        <span class="name-bride" id="brideName">Arlinda</span>
       </div>
       <p class="names-subtitle" id="weddingTagline">Bashkojnë zemrat e tyre</p>
 
@@ -1176,8 +1176,8 @@ function applyChanges() {
   const g = id => document.getElementById(id);
   const v = id => g('in-'+id).value;
 
-  g('groomName').textContent = v('groom') || 'Artan';
-  g('brideName').textContent = v('bride') || 'Arta';
+  g('groomName').textContent = v('groom') || 'Donat';
+  g('brideName').textContent = v('bride') || 'Arlinda';
   g('family1').textContent = v('fam1') || 'Berisha';
   g('family2').textContent = v('fam2') || 'Krasniqi';
   g('weddingDate').innerHTML = (v('date1') || 'E Shtunë') + '<br>' + (v('date2') || '15 Shtator 2025');
@@ -1193,7 +1193,7 @@ function applyChanges() {
   g('quoteSource').textContent = v('quotesrc') || '';
   g('monogram').innerHTML = v('mono') || 'A &amp; A';
   g('footerDate').textContent = v('footdate') || '15 · IX · 2025';
-  g('footerHashtag').textContent = v('tag') || '#ArtandheArta2025';
+  g('footerHashtag').textContent = v('tag') || '#DonatdheArlinda2025';
 
   const cdInput = g('in-countdown').value;
   if (cdInput) {
@@ -1201,8 +1201,8 @@ function applyChanges() {
     updateCountdown();
   }
 
-  const groom = v('groom') || 'Artan';
-  const bride = v('bride') || 'Arta';
+  const groom = v('groom') || 'Donat';
+  const bride = v('bride') || 'Arlinda';
   document.title = `Ftesë Dasme – ${groom} & ${bride}`;
 
   // flash confirm
